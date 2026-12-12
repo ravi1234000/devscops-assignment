@@ -14,8 +14,8 @@ logging.basicConfig(
     format='%(asctime)s %(levelname)s %(message)s',
     stream=sys.stdout
 )
-
 logger = logging.getLogger('devops-task-board')
+logger.setLevel(logging.INFO)
 
 ROOT = Path(__file__).resolve().parent
 
